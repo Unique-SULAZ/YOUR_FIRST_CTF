@@ -4,3 +4,4 @@
 
 <h3> C_LANG </h3>
 
+[0.1_POINTERS](https://github.com/Unique-SULAZ/YOUR_FIRST_CTF/blob/main/C_LANG/0.1_POINTERS.md)
